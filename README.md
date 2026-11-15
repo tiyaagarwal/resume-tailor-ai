@@ -226,7 +226,7 @@ Set these in `.env` at the project root (`server/src/config/env.ts` reads it):
 | `ANTHROPIC_MODEL` | `claude-sonnet-4-6` | Model used for tailoring. |
 | `PORT` | `4000` | Backend port. |
 | `CLIENT_PORT` | `5173` | Vite dev server port. |
-| `CORS_ORIGIN` | `http://localhost:5173` | Origin allowed to call the API. |
+| `CORS_ORIGIN` | `http://localhost:5173` | Comma-separated origin(s) allowed to call the API. |
 | `DATABASE_URL` | `file:./data/db.json` | File-backed store location. |
 | `DATA_DIR` | `./data` | Root for uploads + generated PDFs/DOCX (gitignored). |
 | `LATEX_ENGINE` | `pdflatex` | LaTeX binary to invoke. |
