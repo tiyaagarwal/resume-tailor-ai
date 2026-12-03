@@ -24,7 +24,7 @@ export async function ensureEngine(): Promise<void> {
     engineChecked = false;
     throw new AppError(
       500,
-      `LaTeX engine "${ENGINE}" was not found on PATH. Install TeX Live (Debian/Ubuntu: "sudo apt-get install texlive-latex-recommended texlive-fonts-recommended"; macOS: "brew install --cask basictex") and restart the server.`,
+      `LaTeX engine "${ENGINE}" was not found on PATH. Install TeX Live (Debian/Ubuntu: "sudo apt-get install texlive-latex-recommended texlive-fonts-recommended texlive-latex-extra"; macOS: "brew install --cask basictex") and restart the server.`,
     );
   }
 }
