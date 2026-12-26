@@ -282,6 +282,7 @@ It runs the entire pipeline against sample data end-to-end and writes a real com
 | `GET` | `/api/resumes` / `/api/resumes/:id` | List / fetch master resumes |
 | `POST` | `/api/job-descriptions` | Submit a JD (`{ text }` JSON, or `multipart/form-data` field `jd`) |
 | `POST` | `/api/generate` | `{ masterResumeId, jobDescriptionId }` → full `GenerationResult` |
+| `GET` | `/api/generations/:id` | Fetch a single generation's full `GenerationResult` |
 | `POST` | `/api/generations/:id/regenerate` | Re-run AI tailoring + validation, respecting locked bullets |
 | `POST` | `/api/generations/:id/optimize` | Re-run only the one-page optimizer on edited content |
 | `PATCH` | `/api/generations/:id/sections` | Toggle section visibility |
